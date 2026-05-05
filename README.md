@@ -12,3 +12,7 @@ finish in seconds.
 
 - `README.md` — this file
 - `src/hello.ts` — a single function the engine can refactor or extend
+
+## Quick start
+
+- Run `npx tsx src/hello.ts` to greet the world
